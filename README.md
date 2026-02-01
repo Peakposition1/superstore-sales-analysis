@@ -1,5 +1,4 @@
-# superstore-sales-analysis
-Exploratory analysis of Superstore sales data using Python
+# Superstore Sales Analysis
 
 ## Project Overview
 This project analyzes the Superstore sales dataset to understand sales performance and regional trends. The goal is to extract insights that support better business decisions.
